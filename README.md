@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey there, I'm FierceRaven41
 
-<!--
-**FierceRaven41/FierceRaven41** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineer. Talk is cheap, show me the code.
 
-Here are some ideas to get you started:
+**Random fact:** I once fixed a bug by deleting code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**These days:** Learning Rust and Julia; Building a tiny web service; Exploring self-hosting.
+
+**Toolbox:** `TypeScript & Node.js` · `Python & pandas` · `Swift` · `Python` · `Kotlin & Android` · `C` · `Scala`
+
+**On my radar:** automation, self-hosting and debugging
+
+**Who am I:** Data engineer · Java & Kotlin.
+
+Happy coding!
